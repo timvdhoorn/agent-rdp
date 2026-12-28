@@ -1,6 +1,6 @@
 ---
 name: agent-rdp
-description: Controls Windows Remote Desktop sessions for automation, testing, and remote administration. Use when the user needs to connect to Windows machines via RDP, take screenshots, click, type, or interact with remote Windows desktops.
+description: Control Windows machines over Remote Desktop (RDP). Use to connect, take screenshots, click, type, automate or administer them.
 allowed-tools: Bash(agent-rdp:*)
 ---
 
